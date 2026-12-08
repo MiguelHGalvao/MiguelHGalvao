@@ -6,13 +6,17 @@
   <h3>Software Development · Artificial Intelligence · Data & Business</h3>
 
   <p>
-    <a href="https://miguelhgalvao.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfólio-Visitar-123B63?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" /></a>
+    <a href="https://miguelgalvao.com.br/"><img src="https://img.shields.io/badge/Portfólio-Visitar-123B63?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" /></a>
     <a href="https://www.linkedin.com/in/miguelhenriquegalvao/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://github.com/BlocoParalelo"><img src="https://img.shields.io/badge/Bloco%20Paralelo-Tecnologia%20%26%20Inovação-181717?style=for-the-badge&logo=github&logoColor=white" alt="Bloco Paralelo" /></a>
   </p>
 
   <p>
-    <a href="#-sobre-mim">Português</a> ·
+    <a href="https://github.com/MiguelHGalvao/certificados"><img src="https://img.shields.io/badge/Certificados-Consultar-22A6B3?style=for-the-badge&logo=github&logoColor=white" alt="Certificados" /></a>
+  </p>
+
+  <p>
+    <a href="#sobre-mim">Português</a> ·
     <a href="#about-me">English</a>
   </p>
 
@@ -50,13 +54,20 @@ Busco desenvolver uma visão que vá além da implementação técnica: compreen
 | **Aplicações e backend** | Streamlit, Flask, consumo de APIs, JSON e SQLite, conforme os projetos. |
 | **Ferramentas de desenvolvimento** | Git, GitHub e Visual Studio Code. |
 
-**Nota sobre proficiência:** esta seção diferencia minha principal base técnica das tecnologias com as quais tive contato em projetos. Ter utilizado uma tecnologia com assistência de IA não significa domínio ou autonomia para desenvolver com ela sem apoio.
+**Nota sobre proficiência:** esta seção diferencia minha principal base técnica das tecnologias com as quais tive contato em projetos. Também venho explorando React, TypeScript, Expo e Supabase em projetos práticos, ainda consolidando minha autonomia. Ter utilizado uma tecnologia com assistência de IA não significa domínio ou autonomia para desenvolver com ela sem apoio.
 
 ## Projetos em destaque
 
 Seleciono projetos que representam diferentes dimensões do meu desenvolvimento: aplicações com IA, análise de dados, software e experiências interativas.
 
-### 1. CodeForge AI
+### Dashboard de Segurança Pública — SSP-SP
+**Power BI · Business Intelligence · Análise de dados**
+
+Projeto educacional desenvolvido durante o curso de Power BI no SENAI SP, com análise de dados criminais da Secretaria da Segurança Pública de São Paulo, incluindo indicadores de furtos e roubos, evolução mensal e distribuição geográfica.
+
+[Repositório de estudos em Power BI](https://github.com/MiguelHGalvao/curso-power-bi-senai)
+
+### CodeForge AI
 **Python · Streamlit · Groq API · LLMs**
 
 Assistente de programação com IA generativa, voltado a apoiar o aprendizado de Python por meio de explicações, exemplos de código e interação em formato de chat.
@@ -67,7 +78,7 @@ Assistente de programação com IA generativa, voltado a apoiar o aprendizado de
 
 [Repositório](https://github.com/MiguelHGalvao/codeforge_ai)
 
-### 2. Finance Dashboard
+### Finance Dashboard
 **Python · Streamlit · Plotly · SQLite/PostgreSQL**
 
 Plataforma de análise financeira com recursos para acompanhar carteira, explorar indicadores e estudar ativos do mercado brasileiro.
@@ -81,7 +92,7 @@ Projeto de caráter educacional. Não constitui recomendação de investimento.
 
 [Repositório](https://github.com/MiguelHGalvao/finance-dashbord)
 
-### 3. CIARTEC 2026
+### CIARTEC 2026
 **HTML · CSS · JavaScript · JSON · Python (análise de dados)**
 
 Experiência web educativa desenvolvida para um projeto acadêmico, com conteúdo interativo sobre a Oceania e foco na Nova Zelândia.
@@ -92,7 +103,7 @@ Experiência web educativa desenvolvida para um projeto acadêmico, com conteúd
 
 [Repositório](https://github.com/MiguelHGalvao/projeto-ciartec-2026)
 
-### 4. Startup Tycoon
+### Startup Tycoon
 **Python · Pygame · Programação orientada a objetos**
 
 Jogo de simulação e gestão empresarial no qual o jogador toma decisões para desenvolver uma startup, administrar recursos e expandir o negócio.
@@ -103,7 +114,7 @@ Jogo de simulação e gestão empresarial no qual o jogador toma decisões para 
 
 [Repositório](https://github.com/MiguelHGalvao/startup-tycoon)
 
-### 5. Chatte
+### Chatte
 **Python · Streamlit · JSON**
 
 Aplicação de comunicação em formato de chat, criada para explorar interfaces conversacionais, gerenciamento de sessões e persistência local de mensagens.
@@ -115,13 +126,13 @@ Aplicação de comunicação em formato de chat, criada para explorar interfaces
 [Repositório](https://github.com/MiguelHGalvao/chatte)
 
 <p align="center">
-  <a href="https://miguelhgalvao.github.io/portfolio/"><strong>Ver portfólio completo e demonstrações →</strong></a>
+  <a href="https://miguelgalvao.com.br/"><strong>Ver portfólio completo e demonstrações →</strong></a>
 </p>
 
 ## Formação e certificações
 
 **Fábrica de Programadores — SENAI SP**  
-Formação concluída com foco em programação, desenvolvimento de software, lógica, resolução de problemas e projetos práticos.
+Formação concluída em 2026 (220 horas), com foco em programação, desenvolvimento de software, lógica, resolução de problemas e projetos práticos.
 
 Outros estudos e certificações incluem:
 
@@ -135,6 +146,8 @@ Outros estudos e certificações incluem:
 - Blockchain e Data Centers — SENAI.
 - Segurança Cibernética e Privacidade e Proteção de Dados (LGPD) — SENAI.
 - Informática Básica — Prefeitura de Santana de Parnaíba.
+
+[Consultar certificados disponíveis em PDF →](https://github.com/MiguelHGalvao/certificados)
 
 ## Bloco Paralelo
 
@@ -152,7 +165,7 @@ Acredito no aprendizado contínuo, na experimentação e na capacidade de transf
 
 ## Contato
 
-- **Portfólio:** [miguelhgalvao.github.io/portfolio](https://miguelhgalvao.github.io/portfolio/)
+- **Portfólio:** [miguelgalvao.com.br](https://miguelgalvao.com.br/)
 - **LinkedIn:** [linkedin.com/in/miguelhenriquegalvao](https://www.linkedin.com/in/miguelhenriquegalvao/)
 - **GitHub:** [@MiguelHGalvao](https://github.com/MiguelHGalvao)
 - **Bloco Paralelo:** [github.com/BlocoParalelo](https://github.com/BlocoParalelo) — iniciativa de tecnologia, economia e inovação.
@@ -175,7 +188,7 @@ Acredito no aprendizado contínuo, na experimentação e na capacidade de transf
 <a id="about-me"></a>
 
 <div align="right">
-  <sub>🇺🇸 English version · <a href="#-sobre-mim">Back to Portuguese ↑</a></sub>
+  <sub>🇺🇸 English version · <a href="#sobre-mim">Back to Portuguese ↑</a></sub>
 </div>
 
 ## About me
@@ -203,13 +216,20 @@ I aim to look beyond implementation: understand the problem, structure a solutio
 | **Applications and backend** | Streamlit, Flask, API consumption, JSON, and SQLite, depending on the project. |
 | **Development tools** | Git, GitHub, and Visual Studio Code. |
 
-**Proficiency note:** this section distinguishes my main technical foundation from technologies I have explored through projects. Using a technology with AI assistance does not necessarily mean I can develop with it independently.
+**Proficiency note:** this section distinguishes my main technical foundation from technologies I have explored through projects. I am also exploring React, TypeScript, Expo, and Supabase through practical projects while developing greater independence. Using a technology with AI assistance does not necessarily mean I can develop with it independently.
 
 ## Featured projects
 
 A selection of projects that represents different aspects of my development: AI-powered applications, data analysis, software, and interactive experiences.
 
-### 1. CodeForge AI
+### Public Safety Dashboard — SSP-SP
+**Power BI · Business Intelligence · Data analysis**
+
+Educational project developed during the SENAI SP Power BI course, exploring crime data from São Paulo's public safety department, including theft and robbery indicators, monthly trends, and geographic distribution.
+
+[Power BI study repository](https://github.com/MiguelHGalvao/curso-power-bi-senai)
+
+### CodeForge AI
 **Python · Streamlit · Groq API · LLMs**
 
 An AI-powered programming assistant designed to support Python learning through explanations, code examples, and a chat-based interface.
@@ -220,7 +240,7 @@ An AI-powered programming assistant designed to support Python learning through 
 
 [Repository](https://github.com/MiguelHGalvao/codeforge_ai)
 
-### 2. Finance Dashboard
+### Finance Dashboard
 **Python · Streamlit · Plotly · SQLite/PostgreSQL**
 
 A financial analysis platform with tools to monitor a portfolio, explore indicators, and study Brazilian market assets.
@@ -234,7 +254,7 @@ Educational project. It does not provide investment advice.
 
 [Repository](https://github.com/MiguelHGalvao/finance-dashbord)
 
-### 3. CIARTEC 2026
+### CIARTEC 2026
 **HTML · CSS · JavaScript · JSON · Python (data analysis)**
 
 An educational web experience developed for an academic project, featuring interactive content about Oceania, with a focus on New Zealand.
@@ -245,7 +265,7 @@ An educational web experience developed for an academic project, featuring inter
 
 [Repository](https://github.com/MiguelHGalvao/projeto-ciartec-2026)
 
-### 4. Startup Tycoon
+### Startup Tycoon
 **Python · Pygame · Object-Oriented Programming**
 
 A business management simulation game where players make decisions to develop a startup, manage resources, and grow the company.
@@ -256,7 +276,7 @@ A business management simulation game where players make decisions to develop a 
 
 [Repository](https://github.com/MiguelHGalvao/startup-tycoon)
 
-### 5. Chatte
+### Chatte
 **Python · Streamlit · JSON**
 
 A chat application built to explore conversational interfaces, session management, and local message persistence.
@@ -268,13 +288,13 @@ A chat application built to explore conversational interfaces, session managemen
 [Repository](https://github.com/MiguelHGalvao/chatte)
 
 <p align="center">
-  <a href="https://miguelhgalvao.github.io/portfolio/"><strong>Explore my full portfolio and project demos →</strong></a>
+  <a href="https://miguelgalvao.com.br/"><strong>Explore my full portfolio and project demos →</strong></a>
 </p>
 
 ## Education and certifications
 
 **Fábrica de Programadores — SENAI SP**  
-Completed training focused on programming, software development, logic, problem-solving, and practical projects.
+Completed in 2026 (220 hours), with training focused on programming, software development, logic, problem-solving, and practical projects.
 
 Additional courses and certifications include:
 
@@ -288,6 +308,8 @@ Additional courses and certifications include:
 - Blockchain and Data Centers — SENAI.
 - Cybersecurity and Data Privacy (LGPD) — SENAI.
 - Basic Computer Skills — Santana de Parnaíba City Hall.
+
+[View available PDF certificates →](https://github.com/MiguelHGalvao/certificados)
 
 ## Bloco Paralelo
 
@@ -305,7 +327,7 @@ I value continuous learning, experimentation, and turning problems into practica
 
 ## Contact
 
-- **Portfolio:** [miguelhgalvao.github.io/portfolio](https://miguelhgalvao.github.io/portfolio/)
+- **Portfolio:** [miguelgalvao.com.br](https://miguelgalvao.com.br/)
 - **LinkedIn:** [linkedin.com/in/miguelhenriquegalvao](https://www.linkedin.com/in/miguelhenriquegalvao/)
 - **GitHub:** [@MiguelHGalvao](https://github.com/MiguelHGalvao)
 - **Bloco Paralelo:** [github.com/BlocoParalelo](https://github.com/BlocoParalelo) — a technology, economics, and innovation initiative.
