@@ -12,7 +12,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/MiguelHGalvao/certificados"><img src="https://img.shields.io/badge/Certificados-Consultar-22A6B3?style=for-the-badge&logo=github&logoColor=white" alt="Certificados" /></a>
+    <a href="https://github.com/MiguelHGalvao/certificados-publicos"><img src="https://img.shields.io/badge/Certificados-Consultar-22A6B3?style=for-the-badge&logo=github&logoColor=white" alt="Certificados" /></a>
   </p>
 
   <p>
@@ -29,7 +29,7 @@
 
 Sou estudante e desenvolvedor em formação, interessado em conectar **tecnologia, inteligência artificial e visão de negócios** para transformar ideias em soluções digitais.
 
-Minha base técnica foi construída principalmente na Fábrica de Programadores do **SENAI SP**, com estudos e projetos envolvendo desenvolvimento de software, Python, lógica de programação, dados e resolução de problemas.
+Minha base técnica foi construída principalmente na **Fábrica de Programadores**, em parceria com o SENAI Suzana Dias, com estudos e projetos envolvendo desenvolvimento de software, Python, lógica de programação, dados e resolução de problemas.
 
 Tenho interesse especial em três frentes:
 
@@ -131,8 +131,8 @@ Aplicação de comunicação em formato de chat, criada para explorar interfaces
 
 ## Formação e certificações
 
-**Fábrica de Programadores — SENAI SP**  
-Formação concluída em 2026 (220 horas), com foco em programação, desenvolvimento de software, lógica, resolução de problemas e projetos práticos.
+**Fábrica de Programadores — em parceria com SENAI Suzana Dias**  
+Formação concluída em 2026 (260 horas), com foco em programação, desenvolvimento de software, lógica, resolução de problemas e projetos práticos.
 
 Outros estudos e certificações incluem:
 
@@ -147,7 +147,7 @@ Outros estudos e certificações incluem:
 - Segurança Cibernética e Privacidade e Proteção de Dados (LGPD) — SENAI.
 - Informática Básica — Prefeitura de Santana de Parnaíba.
 
-[Consultar certificados disponíveis em PDF →](https://github.com/MiguelHGalvao/certificados)
+[Consultar catálogo público de formação →](https://github.com/MiguelHGalvao/certificados-publicos)
 
 ## Bloco Paralelo
 
@@ -195,7 +195,7 @@ Acredito no aprendizado contínuo, na experimentação e na capacidade de transf
 
 I'm a student and aspiring software developer interested in connecting **technology, artificial intelligence, and business thinking** to turn ideas into digital solutions.
 
-I built my technical foundation mainly through the **SENAI SP Fábrica de Programadores** program, studying software development, Python, programming logic, data, and problem-solving through practical projects.
+I built my technical foundation mainly through the **Fábrica de Programadores** program, in partnership with SENAI Suzana Dias, studying software development, Python, programming logic, data, and problem-solving through practical projects.
 
 My main areas of interest are:
 
@@ -293,8 +293,8 @@ A chat application built to explore conversational interfaces, session managemen
 
 ## Education and certifications
 
-**Fábrica de Programadores — SENAI SP**  
-Completed in 2026 (220 hours), with training focused on programming, software development, logic, problem-solving, and practical projects.
+**Fábrica de Programadores — in partnership with SENAI Suzana Dias**  
+Completed in 2026 (260 hours), with training focused on programming, software development, logic, problem-solving, and practical projects.
 
 Additional courses and certifications include:
 
@@ -309,7 +309,7 @@ Additional courses and certifications include:
 - Cybersecurity and Data Privacy (LGPD) — SENAI.
 - Basic Computer Skills — Santana de Parnaíba City Hall.
 
-[View available PDF certificates →](https://github.com/MiguelHGalvao/certificados)
+[View the public training and certification catalog →](https://github.com/MiguelHGalvao/certificados-publicos)
 
 ## Bloco Paralelo
 
